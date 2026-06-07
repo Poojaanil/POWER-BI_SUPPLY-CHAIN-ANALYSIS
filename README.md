@@ -1,0 +1,2 @@
+# POWER-BI_SUPPLY-CHAIN-ANALYSIS
+This project focuses on analyzing supply chain operations to uncover inefficiencies, optimize logistics, and improve overall business performance. Through data analysis and visualization, the project examines inventory management, supplier performance, transportation costs, order fulfillment, and delivery efficiency to provide actionable insights for decision-making.
